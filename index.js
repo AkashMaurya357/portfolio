@@ -28,7 +28,7 @@ const education = [
         "2024–2027",
         "B.Tech in Computer Science and Engineering",
         "Jaypee Institute of Information Technology, Noida",
-        "6.21 CGPA · Pursuing",
+        "6.85 CGPA · Pursuing",
         ""
     ],
 
